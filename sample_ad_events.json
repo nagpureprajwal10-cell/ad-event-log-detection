@@ -1,0 +1,11 @@
+[
+  {"timestamp": "2026-12-17T10:01:12Z", "event_id": 4769, "user": "svc_sql", "spn": "MSSQLSvc/db01.lab.local:1433", "source_ip": "10.0.1.50", "encryption": "0x17", "pre_auth_type": null, "status": "Success"},
+  {"timestamp": "2026-12-17T10:01:15Z", "event_id": 4769, "user": "svc_web", "spn": "HTTP/web01.lab.local", "source_ip": "10.0.1.50", "encryption": "0x17", "pre_auth_type": null, "status": "Success"},
+  {"timestamp": "2026-12-17T10:01:18Z", "event_id": 4769, "user": "svc_backup", "spn": "HOST/bkp01.lab.local", "source_ip": "10.0.1.50", "encryption": "0x17", "pre_auth_type": null, "status": "Success"},
+  {"timestamp": "2026-12-17T10:04:02Z", "event_id": 4768, "user": "legacy_user", "spn": null, "source_ip": "10.0.1.88", "encryption": "0x17", "pre_auth_type": "0", "status": "Success"},
+  {"timestamp": "2026-12-17T10:06:10Z", "event_id": 4625, "user": "alice", "spn": null, "source_ip": "10.0.1.99", "encryption": null, "pre_auth_type": null, "status": "Failure"},
+  {"timestamp": "2026-12-17T10:06:12Z", "event_id": 4625, "user": "bob", "spn": null, "source_ip": "10.0.1.99", "encryption": null, "pre_auth_type": null, "status": "Failure"},
+  {"timestamp": "2026-12-17T10:06:14Z", "event_id": 4625, "user": "charlie", "spn": null, "source_ip": "10.0.1.99", "encryption": null, "pre_auth_type": null, "status": "Failure"},
+  {"timestamp": "2026-12-17T10:06:16Z", "event_id": 4625, "user": "dave", "spn": null, "source_ip": "10.0.1.99", "encryption": null, "pre_auth_type": null, "status": "Failure"},
+  {"timestamp": "2026-12-17T10:08:00Z", "event_id": 4769, "user": "prajwal", "spn": "CIFS/fs01.lab.local", "source_ip": "10.0.1.12", "encryption": "0x12", "pre_auth_type": null, "status": "Success"}
+]
