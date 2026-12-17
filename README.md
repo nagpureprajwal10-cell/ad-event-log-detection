@@ -1,6 +1,3 @@
-# ad-event-log-detection
-Python-based Active Directory Security Event Log Detector for Kerberoasting, AS-REP Roasting, and Password Spraying (Event IDs 4769, 4768, 4625)
-
 # Active Directory Security Event Log Detector
 
 A lightweight Python detection engineering tool that parses Windows Security Event Log exports (JSON) to identify **Kerberos ticket abuse** and **Active Directory credential attacks**—mapping detections to Windows Event IDs (`4769`, `4768`, `4625`) and MITRE ATT&CK **Credential Access** categories, while exporting structured JSON/CSV triage reports.
