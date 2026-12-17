@@ -1,0 +1,4 @@
+source_ip,attack_type,affected_accounts,event_count,severity,mitre_category,mitigation
+10.0.1.88,AS-REP Roasting,legacy_user,1,HIGH,Credential Access,Enable Kerberos pre-authentication and enforce strong passwords.
+10.0.1.50,Kerberoasting,"HOST/bkp01.lab.local, HTTP/web01.lab.local, MSSQLSvc/db01.lab.local:1433",3,HIGH,Credential Access,"Use AES encryption, gMSA accounts, and long random service passwords."
+10.0.1.99,Password Spraying,"alice, bob, charlie, dave",4,MEDIUM,Credential Access,"Enable smart lockout policies, MFA, and monitor authentication spikes."

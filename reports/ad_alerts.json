@@ -1,0 +1,29 @@
+[
+  {
+    "source_ip": "10.0.1.88",
+    "attack_type": "AS-REP Roasting",
+    "affected_accounts": "legacy_user",
+    "event_count": 1,
+    "severity": "HIGH",
+    "mitre_category": "Credential Access",
+    "mitigation": "Enable Kerberos pre-authentication and enforce strong passwords."
+  },
+  {
+    "source_ip": "10.0.1.50",
+    "attack_type": "Kerberoasting",
+    "affected_accounts": "HOST/bkp01.lab.local, HTTP/web01.lab.local, MSSQLSvc/db01.lab.local:1433",
+    "event_count": 3,
+    "severity": "HIGH",
+    "mitre_category": "Credential Access",
+    "mitigation": "Use AES encryption, gMSA accounts, and long random service passwords."
+  },
+  {
+    "source_ip": "10.0.1.99",
+    "attack_type": "Password Spraying",
+    "affected_accounts": "alice, bob, charlie, dave",
+    "event_count": 4,
+    "severity": "MEDIUM",
+    "mitre_category": "Credential Access",
+    "mitigation": "Enable smart lockout policies, MFA, and monitor authentication spikes."
+  }
+]
